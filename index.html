@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch me if You Can in Js</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            position: relative;
+        }
+
+        .container{
+            height: 300px;
+            width: 600px;
+            border: 2px solid white;
+            text-align: center;
+            font-size: larger;
+            border-radius: 10px ;
+            background-color: rgb(2, 44, 49);
+            overflow: hidden;
+        }
+        #btn{
+            height: 40px;
+            width: 80px;
+            background-color: maroon;
+            color: white;
+            border-radius: 10px;
+            font-size: larger;
+            transition: .5s ease-in-out;
+            z-index: 1;
+            position: relative;
+            cursor: pointer;
+            
+        }
+        
+        #yes{
+            height: 40px;
+            width: 80px;
+            background-color: rgb(20, 129, 62);
+            color: white;
+            border-radius: 10px;
+            font-size: larger;
+            position: relative;
+            top: 0;
+            left: 0;
+            cursor: pointer;
+        }
+
+
+        @media screen and (max-width : 650px) {
+            .container{
+                width: 300;
+                margin: 20px 20px 0 20px;
+            
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- <button id="btn" onmouseover="catchme()">Catch me</button> -->
+     <div class="container">
+        <h1 style="color: white">Do You Love Me.......?</h1>
+        <button onclick="yes()" id="yes">Yes</button>
+     <button id="btn" onmouseover="catchme()">NO</button>
+
+     </div>
+
+    <script>
+        function catchme(){
+            btn.style.position='absolute';
+            btn.style.left=Math.random()*50+'vw';
+            btn.style.top=Math.random()*50+'vh';
+        }
+        function yes(){
+            alert('Thank You so Much My Love....!')
+        }
+    </script>
+</body>
+</html>
